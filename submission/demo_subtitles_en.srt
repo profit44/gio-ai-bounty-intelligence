@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:07,500
+Every week, builders waste hours on bounties that are fake, expired, or quietly need a deposit.
+
+2
+00:00:07,500 --> 00:00:15,000
+And when a sponsor says "we paid", nobody checks.
+
+3
+00:00:15,000 --> 00:00:27,000
+Meet GIO AI Bounty Intelligence. It finds opportunities from official sources, verifies the reward and flags scams.
+
+4
+00:00:27,000 --> 00:00:40,000
+It gives you one recommendation, or tells you honestly that nothing qualifies.
+
+5
+00:00:40,000 --> 00:00:50,000
+This is live data: Devpost, Superteam Earn and GitHub bounties, plus hand-verified official pages.
+
+6
+00:00:50,000 --> 00:01:00,000
+Each one is scored out of 100 for verification, profitability, safety and feasibility.
+
+7
+00:01:00,000 --> 00:01:20,000
+Open any listing: six verification checks, expected value per hour, win probability, and every risk flag with the exact text.
+
+8
+00:01:20,000 --> 00:01:30,000
+Paste anything suspicious. This DEMO airdrop uses a lookalike OKX domain and asks for a fee.
+
+9
+00:01:30,000 --> 00:01:40,000
+"Connect wallet to claim" — GIO rates it critical in milliseconds.
+
+10
+00:01:40,000 --> 00:01:52,000
+Now the on-chain part. GIO reads X Layer mainnet live and talks to the TapeOut processor factory.
+
+11
+00:01:52,000 --> 00:02:05,000
+It verifies a project's claim: official processor, circuit exists, container opened, DeWEB live.
+
+12
+00:02:05,000 --> 00:02:15,000
+For payouts, paste a transaction hash. GIO decodes the receipt straight from X Layer.
+
+13
+00:02:15,000 --> 00:02:25,000
+Token, amount, sender, recipient, confirmations. This sample is a real transfer, used only as an example.
+
+14
+00:02:25,000 --> 00:02:40,000
+Our GioBountyRegistry contract adds public attestations and payout links on X Layer. It is compiled and tested.
+
+15
+00:02:40,000 --> 00:02:50,000
+English and Bahasa Indonesia, desktop and mobile.
+
+16
+00:02:50,000 --> 00:02:55,000
+GIO. Find opportunities. Verify rewards. Execute smarter.

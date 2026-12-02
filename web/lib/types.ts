@@ -1,0 +1,40 @@
+export type Source = "official" | "devpost" | "superteam" | "github" | "demo" | "custom";
+export type Opportunity = {
+  id: string;
+  title: string;
+  source: Source;
+  sourceUrl: string;
+  organizer: string | null;
+  organizerVerified: boolean | null;
+  kind: "hackathon" | "bounty" | "issue" | "grant";
+  rewardText: string;
+  rewardUSD: number | null;
+  rewardToken: string | null;
+  prizeCount: number | null;
+  deadline: string | null; // ISO UTC
+  deadlinePrecision: "exact" | "date-only" | "unknown";
+  status: "open" | "closed" | "unknown";
+  participants: number | null;
+  participantsKind?: "registrations" | "submissions";
+  requirements: string[];
+  capitalRequired: boolean | null;
+  description?: string;
+  tags: string[];
+  isDemo: boolean;
+  fetchedAt: string;
+};
+export type Check = { key: string; label: string; pass: boolean | null; detail: string };
+export type ScamFlag = { key: string; label: string; weight: number; evidence?: string };
+export type Analysis = {
+  id: string;
+  checks: Check[];
+  verification: "verified" | "partial" | "unverified";
+  scam: { risk: number; level: "low" | "medium" | "high" | "critical"; flags: ScamFlag[] };
+  profit: { score: number; expectedUSD: number | null; estHours: number; usdPerHour: number | null; winProb: number | null; difficulty: "easy" | "medium" | "hard" };
+  score: number;
+  breakdown: { verification: number; profitability: number; safety: number; feasibility: number };
+  eligibleV2: boolean;
+  recommended: boolean;
+  reasons: string[];
+  hoursLeft: number | null;
+};

@@ -1,0 +1,22 @@
+// Records a silent raw walkthrough of the running app (BASE_URL, default http://localhost:3100).
+import { chromium } from "@playwright/test";
+import fs from "node:fs";
+const base = process.env.BASE_URL || "http://localhost:3100";
+const out = "../submission/video";
+const browser = await chromium.launch();
+const ctx = await browser.newContext({ viewport: { width: 1280, height: 720 }, recordVideo: { dir: out, size: { width: 1280, height: 720 } } });
+const p = await ctx.newPage();
+const w = (ms) => p.waitForTimeout(ms);
+await p.goto(base); await p.getByTestId("recommendation").waitFor({ timeout: 45000 }); await w(3000);
+await p.mouse.wheel(0, 500); await w(2500); await p.mouse.wheel(0, -500); await w(1000);
+await p.getByTestId("tab-discover").click(); await w(1500); await p.getByTestId("search").pressSequentially("X Layer", { delay: 80 }); await w(1200);
+await p.locator("[data-testid=opps-table] tbody tr").first().click(); await w(3500); await p.mouse.wheel(0, 400); await w(2000); await p.keyboard.press("Escape"); await p.getByText("Close").click(); await w(800);
+await p.getByTestId("tab-verify").click(); await w(800); await p.getByTestId("scam-example").click(); await w(1500); await p.getByTestId("scam-run").click(); await w(1500); await p.mouse.wheel(0, 500); await w(3000); await p.mouse.wheel(0, -500);
+await p.getByTestId("tab-xlayer").click(); await p.getByTestId("cpu-count").filter({ hasText: /\d/ }).waitFor({ timeout: 30000 }); await w(2500);
+await p.getByTestId("verify-circuit").click(); await p.getByTestId("circuit-result").waitFor({ timeout: 30000 }); await w(3500);
+await p.getByTestId("tab-tracker").click(); await w(800); await p.getByTestId("tx-sample").click(); await w(2500); await p.getByTestId("tx-run").click(); await p.getByTestId("tx-result").waitFor({ timeout: 30000 }); await w(3000);
+await p.getByTestId("addr-run").click(); await p.getByTestId("addr-result").waitFor({ timeout: 45000 }); await p.mouse.wheel(0, 500); await w(3000);
+await p.getByTestId("tab-dashboard").click(); await p.getByTestId("lang-toggle").click(); await w(3000);
+await p.getByTestId("demo-toggle").click(); await w(3500);
+const v = p.video(); await ctx.close(); await browser.close();
+const src = await v.path(); fs.renameSync(src, `${out}/gio-walkthrough-raw.webm`); console.log("saved", `${out}/gio-walkthrough-raw.webm`);

@@ -1,0 +1,17 @@
+# Submission checklist — X Layer TapeOut Accelerate (deadline 8 Dec 2026 06:59 WIB, provisional)
+- [x] Competition verified from the official page (COMPETITION_VERIFICATION.md)
+- [x] Working app (local), live X Layer mainnet reads of TapeOut contracts
+- [x] Project description with product, target users and reach, revenue model, why users pay and stay (PROJECT_DESCRIPTION.md)
+- [x] Which TapeOut features are used, with contract addresses
+- [x] "New development during event" statement (all code written 2 Dec 2026)
+- [x] Demo video script, subtitles, ID narration, storyboard, screenshots, recording list
+- [x] Raw silent walkthrough recording (submission/video/gio-walkthrough-raw.webm)
+- [x] Testing report, security review
+- [x] Source ZIP (/workspace/GIO_AI_BOUNTY_INTELLIGENCE.zip)
+- [ ] **Public access link** (needs approval: hosting account, e.g. Vercel / Render / VPS) ← required by rules for apps
+- [ ] **Public repo** (needs approval: GitHub account)
+- [ ] Final narrated demo video ≤ 3 min uploaded (YouTube or Drive), then put its link in the form
+- [ ] Optional but stronger: deploy GioBountyRegistry (testnet: faucet; mainnet: approval + ~0.00003 OKB) and add the address
+- [ ] Optional: publish the UI on X Layer DeWEB (OKB cost, approval)
+- [ ] Open the Google Form https://forms.gle/EoDNbxQ65dev1wFd9 with the owner's Google account, map the fields (not yet seen), then the owner's **final approval** → submit
+- [ ] Keep the confirmation (screenshot or email) as proof

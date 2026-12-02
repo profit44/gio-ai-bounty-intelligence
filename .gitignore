@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.local
+artifacts
+cache
+test-results
+playwright-report
+research/
+*.tsbuildinfo
+next-env.d.ts

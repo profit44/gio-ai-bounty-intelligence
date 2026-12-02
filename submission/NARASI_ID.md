@@ -1,0 +1,11 @@
+# Panduan narasi (Bahasa Indonesia) — mengikuti timing script EN
+- **0:00–0:15** Setiap minggu builder buang waktu di bounty palsu, kedaluwarsa, atau yang diam-diam minta deposit. Dan saat sponsor bilang "sudah dibayar", tidak ada yang mengecek.
+- **0:15–0:40** Kenalkan GIO AI Bounty Intelligence: mencari peluang dari sumber resmi, memverifikasi hadiah, menandai scam, lalu memberi satu rekomendasi — atau jujur bilang tidak ada yang layak.
+- **0:40–1:00** Ini data live: Devpost, Superteam Earn, GitHub bounty, plus halaman resmi yang dicek manual. Tiap peluang diberi skor 0–100: verifikasi, profitabilitas, keamanan, kelayakan.
+- **1:00–1:20** Buka satu listing: enam cek verifikasi, nilai harapan per jam, perkiraan peluang menang, dan setiap tanda risiko beserta teks pemicunya.
+- **1:20–1:40** Tempel teks mencurigakan. Contoh airdrop DEMO ini memakai domain tiruan OKX, minta biaya, dan "connect wallet to claim". GIO langsung menilai: kritis.
+- **1:40–2:05** Bagian on-chain: GIO membaca mainnet X Layer secara langsung, terhubung ke factory processor TapeOut, dan bisa memverifikasi klaim proyek: processor resmi, sirkuit ada, container terbuka, DeWEB aktif.
+- **2:05–2:25** Untuk pembayaran, tempel hash transaksi. GIO membaca receipt dari X Layer: token, jumlah, pengirim, penerima, konfirmasi. Contoh ini transfer nyata, hanya sebagai contoh input — bukan pembayaran bounty.
+- **2:25–2:40** Kontrak GioBountyRegistry untuk atestasi publik dan tautan pembayaran di X Layer — sudah dikompilasi dan dites, siap deploy. (Jangan bilang sudah deploy kalau belum.)
+- **2:40–2:50** Dwibahasa Inggris/Indonesia, desktop dan HP.
+- **2:50–2:55** GIO. Temukan peluang. Verifikasi hadiah. Eksekusi lebih cerdas.

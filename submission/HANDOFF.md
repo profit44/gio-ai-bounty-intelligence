@@ -1,0 +1,23 @@
+# HANDOFF — GIO AI Bounty Intelligence (updated 2 Dec 2026, ~18:25 WIB)
+
+## State
+- Competition: X Layer TapeOut Accelerate is **OPEN**. Deadline 7 Dec 2026 23:59 UTC = **8 Dec 2026 06:59 WIB** (provisional). Submission is through a Google Form (sign-in required, fields not seen yet).
+- App: `web/`. It builds and runs. A local server was started on http://localhost:3100 (box-local only; it stops if the box restarts).
+- Tests: vitest 12/12, Playwright 14/14 (desktop + mobile), Hardhat 8/8, deploy gas dry-run OK.
+- Contract: `contracts/contracts/GioBountyRegistry.sol`, **not deployed**. Testnet dev key is in `contracts/.env` (address `0x07B80a21008DE3569643b19D0d9E1edC732F635F`, testnet only, unfunded).
+- Docs: everything is in `submission/`. Screenshots are in `submission/screenshots/`. A raw silent video is in `submission/video/`.
+- ZIP: `/workspace/GIO_AI_BOUNTY_INTELLIGENCE.zip` (no node_modules, .git, .next, .env or research).
+
+## Next steps (in order)
+1. Owner approves hosting, then deploy `web/` to get the public access link (required by the rules).
+2. Owner approves a GitHub repo, then push (see submission/REPO_PREPARATION.md).
+3. Optional: fund the testnet address from the faucet, deploy the registry, and set `GIO_REGISTRY_TESTNET`. Or, with approval, deploy on mainnet (~0.00003 OKB).
+4. Record the narrated video from DEMO_VIDEO_SCRIPT_EN.md (≤ 3 min), upload it, and keep the link.
+5. Open the Google Form with the owner's account, fill it from PROJECT_DESCRIPTION.md, get the owner's FINAL approval, then submit and save the proof.
+
+## Restart commands
+```bash
+cd /workspace/gio-bounty-intel/web && npm run build && npx next start -p 3100
+npx vitest run && npx playwright test
+cd ../contracts && npx hardhat test
+```
