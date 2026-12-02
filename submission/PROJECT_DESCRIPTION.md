@@ -38,3 +38,6 @@ Everything in this repository was written on 2 Dec 2026, inside the event window
 - GIO's own contract: `GioBountyRegistry`. **Not deployed yet**: the address will be added after deployment.
 - Source repository: https://github.com/profit44/gio-ai-bounty-intelligence
 - Access link: https://gio-ai-bounty-intelligence.vercel.app (Vercel production; also https://gio-ai-bounty-intelligence-profit44.vercel.app). It also runs locally with `npm run build && npm start`.
+
+
+**Demo video (2:10, 1080p, EN voiceover + subtitles):** https://github.com/profit44/gio-ai-bounty-intelligence/releases/download/v1.0-demo/GIO_DEMO_FINAL.mp4

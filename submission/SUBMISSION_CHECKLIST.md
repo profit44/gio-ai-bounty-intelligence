@@ -10,7 +10,7 @@
 - [x] Source ZIP (/workspace/GIO_AI_BOUNTY_INTELLIGENCE.zip)
 - [x] **Public access link:** https://gio-ai-bounty-intelligence.vercel.app (Vercel production, deployment `dpl_HjhSWyNN5iwCZvS3P5zjiUwuKzRT`)
 - [x] **Public repo:** https://github.com/profit44/gio-ai-bounty-intelligence
-- [ ] Final narrated demo video ≤ 3 min uploaded (YouTube or Drive), then put its link in the form
+- [x] Final narrated demo video ≤ 3 min produced (submission/video/GIO_DEMO_FINAL.mp4, ~2:10, 1080p, EN voiceover + burned subtitles). Public URL: see HANDOFF.md / release v1.0-demo. Still TODO (user): paste the link into the form.
 - [ ] Optional but stronger: deploy GioBountyRegistry (testnet: faucet; mainnet: approval + ~0.00003 OKB) and add the address
 - [ ] Optional: publish the UI on X Layer DeWEB (OKB cost, approval)
 - [ ] Open the Google Form https://forms.gle/EoDNbxQ65dev1wFd9 with the owner's Google account, map the fields (not yet seen), then the owner's **final approval** → submit

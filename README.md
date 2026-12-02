@@ -6,6 +6,8 @@
 
 GIO finds paid opportunities from official sources (Devpost, Superteam Earn, GitHub 💎 Bounty issues, and hand-verified official pages). For each one it verifies the prize, deadline, organizer and requirements, flags scams with explainable rules, computes expected dollars per hour, and recommends **one** best opportunity, or says *NO QUALIFYING OPPORTUNITY*. On X Layer mainnet it verifies TapeOut circuit claims (factory → processor → circuit NFT → ERC-6551 container → DeWEB status) and sponsor payouts (decoded USDT / USD₮0 / USDG transfers).
 
+**Demo video:** https://github.com/profit44/gio-ai-bounty-intelligence/releases/download/v1.0-demo/GIO_DEMO_FINAL.mp4
+
 ## Features
 1. AI Bounty Discovery (live public APIs plus curated official pages)
 2. Reward Verification (6 checks)
