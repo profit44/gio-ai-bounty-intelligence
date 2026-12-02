@@ -31,4 +31,14 @@ Do **not** prefix these with `NEXT_PUBLIC_`. None are required for a working dem
 | `GIO_REGISTRY_MAINNET` | Address of GioBountyRegistry on chain 196, once deployed | No (do not set until a real mainnet deploy) |
 
 ## After the first deploy
-Put the public URL into `README.md`, `submission/PROJECT_DESCRIPTION.md` (access link), and `submission/SUBMISSION_CHECKLIST.md`, then commit and push.
+Public URL is already in README.md, PROJECT_DESCRIPTION.md, and SUBMISSION_CHECKLIST.md.
+
+## Production (deployed 2 Dec 2026, ~19:01 WIB)
+- Project: `gio-ai-bounty-intelligence` (id `prj_K6JfdlWyFp2uSz5ilkPPmz4xlC1R`) on team `profit44`
+- Production URL: https://gio-ai-bounty-intelligence.vercel.app
+- Also: https://gio-ai-bounty-intelligence-profit44.vercel.app
+- Deployment id: `dpl_HjhSWyNN5iwCZvS3P5zjiUwuKzRT` (target: production, ready)
+- Deployment protection / Vercel Authentication: off (public HTTP 200 without login)
+- Env set (plain, all targets, no secrets): `XLAYER_RPC=https://rpc.xlayer.tech`, `XLAYER_TESTNET_RPC=https://testrpc.xlayer.tech`
+- **Git auto-deploy not linked yet.** The Vercel account has no GitHub integration installed (`git_namespaces` was empty). To make pushes to `profit44/gio-ai-bounty-intelligence` redeploy: in the Vercel dashboard install the Vercel GitHub app for `profit44`, then link this project to that repo with root directory `web`. Until then, production updates are file/CLI deploys.
+

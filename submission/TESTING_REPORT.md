@@ -45,3 +45,9 @@ API checks run: `/api/opportunities` (58 live items from 4 sources), `?demo=1` (
 - Inputs are validated (zod and regex); every endpoint is rate-limited; outbound fetches go only to fixed hosts, with no user-controlled URLs fetched server-side (no SSRF).
 - `npm audit --omit=dev`: postcss (via next, build-time only, processes our own CSS) and ws (via viem, WebSocket transport, not used). Fixing them needs major upgrades (Next 16). Accepted risk for the prototype; documented here.
 - Contract: not audited by a third party.
+
+
+## Live production tests (2 Dec 2026, ~19:02 WIB)
+Target: https://gio-ai-bounty-intelligence.vercel.app (no auth; HTTP 200).
+- `/`, `/api/health`, `/api/opportunities` (58 listings), `/api/xlayer` (chainId 196, 474 TapeOut processors), `/api/tapeout/verify?processor=0&circuit=1` → verified `1.2.0.tape`, `/api/rewards/sample` + `/api/rewards/tx` (real USD₮0 transfer, success), `/api/analyze` scam example → critical. All passed.
+- Playwright against the live URL: **14/14 passed** (desktop 1440×900 + Pixel 7), including no-console-error and no-horizontal-overflow checks.

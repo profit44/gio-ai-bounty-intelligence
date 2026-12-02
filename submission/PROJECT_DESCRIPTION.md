@@ -37,4 +37,4 @@ Everything in this repository was written on 2 Dec 2026, inside the event window
 - TapeOut contracts read (X Layer mainnet, chain 196): factory `0x1f09daefa827f02cbb40967cc91b259763760761`, opener `0x536add8f30f03b69f6fbf29d425a816a0dc50106`, DomainBinding `0x68809fd2fb343aa57d0aeb7f33defe477c9666f9`
 - GIO's own contract: `GioBountyRegistry`. **Not deployed yet**: the address will be added after deployment.
 - Source repository: https://github.com/profit44/gio-ai-bounty-intelligence
-- Access link: **pending public hosting** (Vercel not deployed yet; needs owner approval). It runs locally with `npm run build && npm start`.
+- Access link: https://gio-ai-bounty-intelligence.vercel.app (Vercel production; also https://gio-ai-bounty-intelligence-profit44.vercel.app). It also runs locally with `npm run build && npm start`.
