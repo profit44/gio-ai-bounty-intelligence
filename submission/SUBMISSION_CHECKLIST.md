@@ -9,7 +9,7 @@
 - [x] Testing report, security review
 - [x] Source ZIP (/workspace/GIO_AI_BOUNTY_INTELLIGENCE.zip)
 - [ ] **Public access link** (needs approval: hosting account, e.g. Vercel / Render / VPS) ← required by rules for apps
-- [ ] **Public repo** (needs approval: GitHub account)
+- [x] **Public repo:** https://github.com/profit44/gio-ai-bounty-intelligence
 - [ ] Final narrated demo video ≤ 3 min uploaded (YouTube or Drive), then put its link in the form
 - [ ] Optional but stronger: deploy GioBountyRegistry (testnet: faucet; mainnet: approval + ~0.00003 OKB) and add the address
 - [ ] Optional: publish the UI on X Layer DeWEB (OKB cost, approval)

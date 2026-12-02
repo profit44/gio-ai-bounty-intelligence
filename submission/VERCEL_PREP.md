@@ -1,5 +1,7 @@
 # Vercel deploy prep (not deployed yet)
 
+Repository: https://github.com/profit44/gio-ai-bounty-intelligence
+
 The Next.js app lives in the `web/` folder, not the repo root.
 
 ## Project settings

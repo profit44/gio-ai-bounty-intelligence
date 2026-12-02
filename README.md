@@ -1,6 +1,8 @@
 # GIO AI Bounty Intelligence
 > Find Opportunities. Verify Rewards. Execute Smarter. — built on **X Layer × TapeOut** for the X Layer TapeOut Accelerate hackathon.
 
+**Repository:** https://github.com/profit44/gio-ai-bounty-intelligence
+
 GIO finds paid opportunities from official sources (Devpost, Superteam Earn, GitHub 💎 Bounty issues, and hand-verified official pages). For each one it verifies the prize, deadline, organizer and requirements, flags scams with explainable rules, computes expected dollars per hour, and recommends **one** best opportunity, or says *NO QUALIFYING OPPORTUNITY*. On X Layer mainnet it verifies TapeOut circuit claims (factory → processor → circuit NFT → ERC-6551 container → DeWEB status) and sponsor payouts (decoded USDT / USD₮0 / USDG transfers).
 
 ## Features
@@ -36,6 +38,6 @@ submission/  description, problem, architecture, stack, X Layer integration, com
 HANDOFF.md   current state and next steps
 ```
 ## Honest status
-Read-only on-chain integration is live and tested. The registry contract is tested but **not deployed**. No public URL yet. See `submission/TESTING_REPORT.md`.
+Public repository: https://github.com/profit44/gio-ai-bounty-intelligence. Read-only on-chain integration is live and tested. The registry contract is tested but **not deployed**. No public app URL yet (Vercel not deployed). See `submission/TESTING_REPORT.md`.
 
 Licence: MIT. TapeOut addresses and selectors come from TapeKit (MIT).
